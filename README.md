@@ -6,9 +6,9 @@ VersaGC is a tool for resolving the real genomic sequence across known small or 
 
 Targeted local assembly is used to generate contiguous sequences from Illumina short read WGS data within a user-defined window around the variant start/end coordinates. Gap closure is determined using a combination spanning-alignment check and coverage evaluation. A variety of mechanistic flags are reported to describe complex variants and suggest manual user review if necessary.
 
-##Installation
+## Installation
 
-###Dependencies
+### Dependencies
 
 VersaGC requires SPAdes, minimap2, and samtools to be installed and accessible via your system environment e.g. `$PATH`.
 
@@ -16,13 +16,13 @@ Additionally, the `pysam` python library is required and can be installed via `p
 
 VersaGC was developed in Python 3.10, compatibility with other versions is untested.
 
-###Obtaining VersaGC
+### Obtaining VersaGC
 
 Currently, VersaGC consists solely of two python scripts which can be obtained by cloning this repository. A bioconda package will be included in a future release.
 
-##Running VersaGC
+## Running VersaGC
 
-###Input
+### Input
 VersaGC takes as input the following:
 	1.) A variant call file in `VCF` format produced by an upstream structural/short variant or SNP calling tool
 	2.) A reference genome assembly in `FASTA` format
@@ -30,7 +30,7 @@ VersaGC takes as input the following:
 
 If the input VCF was generated using [CLOVE](https://github.com/PapenfussLab/clove), supporting evidence for each variant will be included in VersaGC's output.
 
-###Invocation
+### Invocation
 VersaGS's two python scripts are called as follows:
 
 ```
