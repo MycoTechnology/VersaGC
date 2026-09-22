@@ -18,7 +18,7 @@ VersaGC was developed in Python 3.10, compatibility with other versions is untes
 
 ### Obtaining VersaGC
 
-Currently, VersaGC consists solely of two python scripts which can be obtained by cloning this repository. A bioconda package will be included in a future release.
+Currently, VersaGC consists solely of two python scripts which can be obtained by downloading them individually or cloning this repository. A bioconda package will be included in a future release.
 
 ## Running VersaGC
 
