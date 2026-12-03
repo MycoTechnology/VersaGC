@@ -1,6 +1,6 @@
 ======== VersaGC IS UNDER CONSTRUCTION ========
 
-# VersaGC: VersaGC: targeted local assembly-based gap closure across known genomic variant loci
+# VersaGC: targeted local assembly-based gap closure across known genomic variant loci
 
 VersaGC is a tool for resolving the real genomic sequence across known small or structural variant breakends.
 
@@ -31,7 +31,7 @@ VersaGC takes as input the following:
 If the input VCF was generated using [CLOVE](https://github.com/PapenfussLab/clove), supporting evidence for each variant will be included in VersaGC's output.
 
 ### Invocation
-VersaGS's two python scripts are called as follows:
+VersaGC's two python scripts are called as follows:
 
 ```
 python3 local_assembly_<version>.py [-h] --vcf VCF --bam BAM --reference REFERENCE
